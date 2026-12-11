@@ -12,7 +12,7 @@
 
     <div class="navbar">
         <div class="nav-container">
-            <a class="logo" href="act-css-table.html">Coffee Bean</a>
+            <a class="logo" href="index.html"">Coffee Bean</a>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#merchandise">Merchandise</a></li>
